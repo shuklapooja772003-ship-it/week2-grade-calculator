@@ -1,0 +1,15 @@
+=====================================================================
+                     OFFICIAL ACADEMIC REPORT
+=====================================================================
+STUDENT NAME       | MATH   | SCI    | ENG    | AVERAGE  | GRADE
+---------------------------------------------------------------------
+Amit Sharma        | 95.0   | 88.0   | 92.0   | 91.67    | A
+Pooja Shukla       | 78.0   | 82.0   | 80.0   | 80.0     | B
+Rahul Verma        | 55.0   | 60.0   | 48.0   | 54.33    | F
+=====================================================================
+
+AGGREGATED SUMMARY STATUS:
+• Total Sample Profile Sizes : 3 Students
+• Combined Group Mean score  : 75.33%
+• Peak Cap Score performance : 91.67%
+• Floor Cap score performance: 54.33%
